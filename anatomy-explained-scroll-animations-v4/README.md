@@ -1,0 +1,1 @@
+# Anatomy Explained Neural-Tech Upgrade\nStatic responsive HTML/CSS/vanilla JS. Deploy this folder to Netlify with publish directory `.` and no build command. Feedback form is a client-side demo confirmation only; connect Netlify Forms or a backend to receive messages.\n
